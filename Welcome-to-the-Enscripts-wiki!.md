@@ -5,7 +5,7 @@ The Wiki page are to better understand and apply the Enscripts that are created!
 
 **Understanding Enproc files:**
 
-Encase is a tool that is utilizing to collect forensic evidences from various sources and process them!
+Encase is a tool that is utilized to collect forensic evidences from various sources and process them!
 Encase Processing is a mechanism through which Encase collected evidences can be analyzed by an investigator in an easily readable manner!
 Processed Evidence enables an investigator to quickly sift through lot of data and hone in on data that is important for analysis and coming to results!
 
